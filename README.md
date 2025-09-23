@@ -32,4 +32,4 @@ Con una interfaz básica hecha en HTML y CSS, y la lógica desarrollada en JavaS
 
 1. Descarga o clona este repositorio en tu computadora:
    ```bash
-   git clone https://github.com/tu-usuario/amigo-secreto.git
+
